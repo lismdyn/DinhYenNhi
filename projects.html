@@ -6,6 +6,24 @@
   <meta content="Sáu bài thực hành của Đinh Yến Nhi" name="description"/>
   <title>Projects | Đinh Yến Nhi</title>
   <link href="assets/css/style.css" rel="stylesheet"/>
+  <style>
+    .pdf-project-file {
+      margin-top: 1.5rem;
+    }
+    .pdf-preview {
+      width: 100%;
+      min-height: 540px;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-radius: 12px;
+      background: #ffffff;
+    }
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+  </style>
 </head>
 <body>
   <header class="site-header shell">
@@ -61,6 +79,7 @@
       </aside>
 
       <div class="project-view">
+        <!-- BÀI 1 -->
         <article class="project-panel" data-lesson="1" data-project-panel="1">
           <header class="project-head">
             <div class="project-number"><span class="project-head-icon">▤</span><small>BÀI 1</small></div>
@@ -68,7 +87,7 @@
               <p class="eyebrow">PRACTICE · DIGITAL LEARNING</p>
               <h2 class="editable" data-edit-key="project-1-title">Bài 1 – Thao tác cơ bản với tệp tin và thư mục</h2>
               <p class="editable" data-edit-key="project-1-desc">Làm quen với thao tác quản lý tệp, thư mục và các thiết lập cơ bản trên máy tính.</p>
-              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span></div>
+              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span><span>PDF</span></div>
             </div>
           </header>
           <div class="project-notes">
@@ -86,7 +105,14 @@
             </section>
             <section>
               <h3>Nội dung chi tiết</h3>
-              <p class="editable" data-edit-key="project-1-detail"><br/></p>
+              <p class="editable" data-edit-key="project-1-detail">Đọc trực tiếp bản PDF chi tiết của Bài 1 bên dưới khi tệp <code>assets/docs/bai1.pdf</code> được thêm vào thư mục.</p>
+              <div class="pdf-project-file">
+                <div class="project-actions">
+                  <a class="action-button primary" href="assets/docs/bai1.pdf" rel="noopener" target="_blank">↗ Mở PDF Bài 1</a>
+                  <a class="action-button" download="bai1.pdf" href="assets/docs/bai1.pdf">↓ Tải PDF Bài 1</a>
+                </div>
+                <iframe class="pdf-preview" loading="lazy" src="assets/docs/bai1.pdf#view=FitH" title="File PDF chi tiết Bài 1"></iframe>
+              </div>
             </section>
           </div>
           <section class="project-file word-project-file">
@@ -97,6 +123,7 @@
           </section>
         </article>
 
+        <!-- BÀI 2 -->
         <article class="project-panel" data-lesson="2" data-project-panel="2" hidden="">
           <header class="project-head">
             <div class="project-number"><span class="project-head-icon">⌕</span><small>BÀI 2</small></div>
@@ -104,7 +131,7 @@
               <p class="eyebrow">PRACTICE · DIGITAL LEARNING</p>
               <h2 class="editable" data-edit-key="project-2-title">Bài 2 – Tìm kiếm và đánh giá thông tin học thuật</h2>
               <p class="editable" data-edit-key="project-2-desc">Thực hành tìm kiếm, chọn lọc và đánh giá nguồn tài liệu phục vụ học tập.</p>
-              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span></div>
+              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span><span>PDF</span></div>
             </div>
           </header>
           <div class="project-notes">
@@ -122,7 +149,14 @@
             </section>
             <section>
               <h3>Nội dung chi tiết</h3>
-              <p class="editable" data-edit-key="project-2-detail"><br/></p>
+              <p class="editable" data-edit-key="project-2-detail">Đọc trực tiếp bản PDF chi tiết của Bài 2 bên dưới khi tệp <code>assets/docs/bai2.pdf</code> được thêm vào thư mục.</p>
+              <div class="pdf-project-file">
+                <div class="project-actions">
+                  <a class="action-button primary" href="assets/docs/bai2.pdf" rel="noopener" target="_blank">↗ Mở PDF Bài 2</a>
+                  <a class="action-button" download="bai2.pdf" href="assets/docs/bai2.pdf">↓ Tải PDF Bài 2</a>
+                </div>
+                <iframe class="pdf-preview" loading="lazy" src="assets/docs/bai2.pdf#view=FitH" title="File PDF chi tiết Bài 2"></iframe>
+              </div>
             </section>
           </div>
           <section class="project-file word-project-file">
@@ -133,6 +167,7 @@
           </section>
         </article>
 
+        <!-- BÀI 3 -->
         <article class="project-panel" data-lesson="3" data-project-panel="3" hidden="">
           <header class="project-head">
             <div class="project-number"><span class="project-head-icon">✎</span><small>BÀI 3</small></div>
@@ -140,7 +175,7 @@
               <p class="eyebrow">PRACTICE · DIGITAL LEARNING</p>
               <h2 class="editable" data-edit-key="project-3-title">Bài 3 – Viết prompt hiệu quả cho các tác vụ học tập</h2>
               <p class="editable" data-edit-key="project-3-desc">Xây dựng yêu cầu rõ ràng, có ngữ cảnh và tiêu chí đầu ra khi làm việc với AI.</p>
-              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span></div>
+              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span><span>PDF</span></div>
             </div>
           </header>
           <div class="project-notes">
@@ -158,7 +193,14 @@
             </section>
             <section>
               <h3>Nội dung chi tiết</h3>
-              <p class="editable" data-edit-key="project-3-detail"><br/></p>
+              <p class="editable" data-edit-key="project-3-detail">Đọc trực tiếp bản PDF chi tiết của Bài 3 bên dưới khi tệp <code>assets/docs/bai3.pdf</code> được thêm vào thư mục.</p>
+              <div class="pdf-project-file">
+                <div class="project-actions">
+                  <a class="action-button primary" href="assets/docs/bai3.pdf" rel="noopener" target="_blank">↗ Mở PDF Bài 3</a>
+                  <a class="action-button" download="bai3.pdf" href="assets/docs/bai3.pdf">↓ Tải PDF Bài 3</a>
+                </div>
+                <iframe class="pdf-preview" loading="lazy" src="assets/docs/bai3.pdf#view=FitH" title="File PDF chi tiết Bài 3"></iframe>
+              </div>
             </section>
           </div>
           <section class="project-file word-project-file">
@@ -169,6 +211,7 @@
           </section>
         </article>
 
+        <!-- BÀI 4 -->
         <article class="project-panel" data-lesson="4" data-project-panel="4" hidden="">
           <header class="project-head">
             <div class="project-number"><span class="project-head-icon">⇄</span><small>BÀI 4</small></div>
@@ -176,7 +219,7 @@
               <p class="eyebrow">PRACTICE · DIGITAL LEARNING</p>
               <h2 class="editable" data-edit-key="project-4-title">Bài 4 – Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h2>
               <p class="editable" data-edit-key="project-4-desc">Sử dụng công cụ số để chia sẻ tài liệu, phối hợp và làm việc nhóm.</p>
-              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span></div>
+              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span><span>PDF</span></div>
             </div>
           </header>
           <div class="project-notes">
@@ -194,7 +237,14 @@
             </section>
             <section>
               <h3>Nội dung chi tiết</h3>
-              <p class="editable" data-edit-key="project-4-detail"><br/></p>
+              <p class="editable" data-edit-key="project-4-detail">Đọc trực tiếp bản PDF chi tiết của Bài 4 bên dưới khi tệp <code>assets/docs/bai4.pdf</code> được thêm vào thư mục.</p>
+              <div class="pdf-project-file">
+                <div class="project-actions">
+                  <a class="action-button primary" href="assets/docs/bai4.pdf" rel="noopener" target="_blank">↗ Mở PDF Bài 4</a>
+                  <a class="action-button" download="bai4.pdf" href="assets/docs/bai4.pdf">↓ Tải PDF Bài 4</a>
+                </div>
+                <iframe class="pdf-preview" loading="lazy" src="assets/docs/bai4.pdf#view=FitH" title="File PDF chi tiết Bài 4"></iframe>
+              </div>
             </section>
           </div>
           <section class="project-file word-project-file">
@@ -205,6 +255,7 @@
           </section>
         </article>
 
+        <!-- BÀI 5 -->
         <article class="project-panel" data-lesson="5" data-project-panel="5" hidden="">
           <header class="project-head">
             <div class="project-number"><span class="project-head-icon">✧</span><small>BÀI 5</small></div>
@@ -212,7 +263,7 @@
               <p class="eyebrow">PRACTICE · DIGITAL LEARNING</p>
               <h2 class="editable" data-edit-key="project-5-title">Bài 5 – Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h2>
               <p class="editable" data-edit-key="project-5-desc">Khám phá quy trình lên ý tưởng, tạo nội dung và hoàn thiện sản phẩm bằng AI.</p>
-              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span></div>
+              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span><span>PDF</span></div>
             </div>
           </header>
           <div class="project-notes">
@@ -230,7 +281,14 @@
             </section>
             <section>
               <h3>Nội dung chi tiết</h3>
-              <p class="editable" data-edit-key="project-5-detail"><br/></p>
+              <p class="editable" data-edit-key="project-5-detail">Đọc trực tiếp bản PDF chi tiết của Bài 5 bên dưới khi tệp <code>assets/docs/bai5.pdf</code> được thêm vào thư mục.</p>
+              <div class="pdf-project-file">
+                <div class="project-actions">
+                  <a class="action-button primary" href="assets/docs/bai5.pdf" rel="noopener" target="_blank">↗ Mở PDF Bài 5</a>
+                  <a class="action-button" download="bai5.pdf" href="assets/docs/bai5.pdf">↓ Tải PDF Bài 5</a>
+                </div>
+                <iframe class="pdf-preview" loading="lazy" src="assets/docs/bai5.pdf#view=FitH" title="File PDF chi tiết Bài 5"></iframe>
+              </div>
             </section>
           </div>
           <section class="project-file word-project-file">
@@ -241,6 +299,7 @@
           </section>
         </article>
 
+        <!-- BÀI 6 -->
         <article class="project-panel" data-lesson="6" data-project-panel="6" hidden="">
           <header class="project-head">
             <div class="project-number"><span class="project-head-icon">◈</span><small>BÀI 6</small></div>
@@ -248,7 +307,7 @@
               <p class="eyebrow">PRACTICE · DIGITAL LEARNING</p>
               <h2 class="editable" data-edit-key="project-6-title">Bài 6 – Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h2>
               <p class="editable" data-edit-key="project-6-desc">Nhận diện giới hạn của AI, kiểm chứng thông tin và sử dụng công nghệ có đạo đức.</p>
-              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span></div>
+              <div class="project-meta"><span>Thực hành</span><span>Học tập số</span><span>Word / DOCX</span><span>PDF</span></div>
             </div>
           </header>
           <div class="project-notes">
@@ -265,7 +324,14 @@
             </section>
             <section>
               <h3>Nội dung chi tiết</h3>
-              <p class="editable" data-edit-key="project-6-detail"><br/></p>
+              <p class="editable" data-edit-key="project-6-detail">Đọc trực tiếp bản PDF chi tiết của Bài 6 bên dưới khi tệp <code>assets/docs/bai6.pdf</code> được thêm vào thư mục.</p>
+              <div class="pdf-project-file">
+                <div class="project-actions">
+                  <a class="action-button primary" href="assets/docs/bai6.pdf" rel="noopener" target="_blank">↗ Mở PDF Bài 6</a>
+                  <a class="action-button" download="bai6.pdf" href="assets/docs/bai6.pdf">↓ Tải PDF Bài 6</a>
+                </div>
+                <iframe class="pdf-preview" loading="lazy" src="assets/docs/bai6.pdf#view=FitH" title="File PDF chi tiết Bài 6"></iframe>
+              </div>
             </section>
           </div>
           <section class="project-file word-project-file">
